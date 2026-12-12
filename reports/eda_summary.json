@@ -1,0 +1,164 @@
+{
+  "total_raw_orders": 99441,
+  "valid_delivered_orders": 96470,
+  "excluded_orders": 2971,
+  "order_status_counts": {
+    "delivered": 96478,
+    "shipped": 1107,
+    "canceled": 625,
+    "unavailable": 609,
+    "invoiced": 314,
+    "processing": 301,
+    "created": 5,
+    "approved": 2
+  },
+  "geo_outside_brazil_points": 42,
+  "leakage_audit": {
+    "shipping_limit_exact_24h_from_approved_frac": 0.7893017268167088,
+    "shipping_limit_exact_24h_from_purchase_frac": 0.0340612516644474
+  },
+  "target_stats": {
+    "is_late_calendar_rate": 0.06773090079817559,
+    "is_late_timestamp_rate": 0.08112366538820359,
+    "actual_days_mean": 12.558217098051976,
+    "actual_days_median": 10.217476851851853,
+    "actual_days_p95": 29.274046296296298,
+    "actual_days_max": 209.6286111111111,
+    "promised_days_median": 23.23087962962963
+  },
+  "review_validation": [
+    {
+      "offset_bucket": "<= -2d",
+      "count": 85173,
+      "mean_score": 4.299484578446221,
+      "low_score_rate": 0.09143742735373886
+    },
+    {
+      "offset_bucket": "-2d to -1d",
+      "count": 1540,
+      "mean_score": 4.123376623376624,
+      "low_score_rate": 0.11753246753246753
+    },
+    {
+      "offset_bucket": "-1d to 0d",
+      "count": 1450,
+      "mean_score": 4.1579310344827585,
+      "low_score_rate": 0.1103448275862069
+    },
+    {
+      "offset_bucket": "0 to +24h\n(on est date)",
+      "count": 1280,
+      "mean_score": 4.03359375,
+      "low_score_rate": 0.12421875
+    },
+    {
+      "offset_bucket": "+1d to +2d",
+      "count": 820,
+      "mean_score": 3.731707317073171,
+      "low_score_rate": 0.19634146341463415
+    },
+    {
+      "offset_bucket": "+2d to +5d",
+      "count": 1468,
+      "mean_score": 2.809264305177112,
+      "low_score_rate": 0.46185286103542234
+    },
+    {
+      "offset_bucket": "> +5d",
+      "count": 4093,
+      "mean_score": 1.78499877840215,
+      "low_score_rate": 0.767896408502321
+    }
+  ],
+  "status_selection_bias": [
+    {
+      "order_status": "delivered",
+      "n": 96478,
+      "med_price": 86.57499999999999,
+      "boleto_rate": 0.19891787679965173
+    },
+    {
+      "order_status": "shipped",
+      "n": 1107,
+      "med_price": 82.4,
+      "boleto_rate": 0.18879855465221318
+    },
+    {
+      "order_status": "canceled",
+      "n": 625,
+      "med_price": 90.0,
+      "boleto_rate": 0.152
+    },
+    {
+      "order_status": "unavailable",
+      "n": 609,
+      "med_price": 204.445,
+      "boleto_rate": 0.24630541871921183
+    },
+    {
+      "order_status": "invoiced",
+      "n": 314,
+      "med_price": 119.7,
+      "boleto_rate": 0.21337579617834396
+    },
+    {
+      "order_status": "processing",
+      "n": 301,
+      "med_price": 129.9,
+      "boleto_rate": 0.23255813953488372
+    },
+    {
+      "order_status": "created",
+      "n": 5,
+      "med_price": NaN,
+      "boleto_rate": 0.4
+    },
+    {
+      "order_status": "approved",
+      "n": 2,
+      "med_price": 104.80000000000001,
+      "boleto_rate": 0.0
+    }
+  ],
+  "splits": {
+    "test": {
+      "n_orders": 18603,
+      "start": "2018-06-01 00:39:55",
+      "end": "2018-08-29 15:00:37",
+      "late_rate": 0.03612320593452669,
+      "late_ts_rate": 0.054776111379884966,
+      "mean_actual_days": 8.632076073950637,
+      "median_actual_days": 7.354548611111111,
+      "n_unique_sellers": 1783,
+      "unseen_seller_orders": 2399,
+      "unseen_seller_order_frac": 0.12895769499543083,
+      "unseen_seller_late_rate": 0.03959983326385994
+    },
+    "train": {
+      "n_orders": 64320,
+      "start": "2016-09-15 12:16:38",
+      "end": "2018-03-31 23:54:10",
+      "late_rate": 0.0794931592039801,
+      "late_ts_rate": 0.09157338308457712,
+      "mean_actual_days": 13.925214945239082,
+      "median_actual_days": 11.640046296296298,
+      "n_unique_sellers": 2075,
+      "unseen_seller_orders": 0,
+      "unseen_seller_order_frac": 0.0,
+      "unseen_seller_late_rate": null
+    },
+    "val": {
+      "n_orders": 13547,
+      "start": "2018-04-01 00:11:32",
+      "end": "2018-05-31 23:51:24",
+      "late_rate": 0.05528899387318226,
+      "late_ts_rate": 0.06769026352698014,
+      "mean_actual_days": 11.459280059614128,
+      "median_actual_days": 9.247928240740741,
+      "n_unique_sellers": 1392,
+      "unseen_seller_orders": 1440,
+      "unseen_seller_order_frac": 0.10629659703255333,
+      "unseen_seller_late_rate": 0.06180555555555556
+    }
+  }
+}

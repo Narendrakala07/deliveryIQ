@@ -1,0 +1,17 @@
+{
+  "n_total_orders": 99441,
+  "n_delivered_orders": 96470,
+  "n_numeric_features": 106,
+  "n_categorical_features": 8,
+  "n_total_features": 114,
+  "splits": {
+    "train": 64320,
+    "test": 18603,
+    "val": 13547
+  },
+  "unseen_seller_orders": {
+    "train": 0,
+    "val": 1440,
+    "test": 2399
+  }
+}
